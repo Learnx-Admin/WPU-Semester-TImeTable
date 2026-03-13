@@ -1,0 +1,294 @@
+/* Global Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
+  background: #f8f9fc;
+  min-height: 100vh;
+}
+
+.App {
+  min-height: 100vh;
+}
+
+/* Gold Header */
+.gold-header {
+  background: linear-gradient(135deg, #d4af37 0%, #e8c547 100%);
+  color: #1a1a1a;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin-bottom: 30px;
+}
+
+.gold-header h1 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* Home Page Styles */
+.home-container {
+  min-height: 100vh;
+}
+
+.home-content {
+  max-width: 650px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.home-content h2 {
+  font-size: 1.5rem;
+  color: #2c3e50;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.welcome-message {
+  font-size: 1rem;
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 30px;
+  padding: 0 15px;
+}
+
+/* Buttons */
+.view-timetable-btn,
+.back-btn {
+  padding: 12px 32px;
+  font-size: 1rem;
+  font-weight: 500;
+  color: white;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.3);
+}
+
+.view-timetable-btn:hover,
+.back-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.view-timetable-btn:active,
+.back-btn:active {
+  transform: translateY(0);
+}
+
+.back-btn {
+  margin-bottom: 20px;
+  padding: 10px 24px;
+  font-size: 0.95rem;
+}
+
+/* Timetable Page Styles */
+.timetable-container {
+  min-height: 100vh;
+  padding-bottom: 30px;
+}
+
+.timetable-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.timetable-content h2 {
+  font-size: 1.5rem;
+  color: #2c3e50;
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* Table Wrapper for Responsiveness */
+.table-wrapper {
+  overflow-x: auto;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  padding: 15px;
+}
+
+/* Timetable Table */
+.timetable {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+}
+
+.timetable thead {
+  background: linear-gradient(135deg, #34495e 0%, #2c3e50 100%);
+  color: white;
+}
+
+.timetable th {
+  padding: 12px 10px;
+  text-align: center;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.timetable td {
+  padding: 12px 10px;
+  text-align: center;
+  border: 1px solid #e8e8e8;
+  vertical-align: middle;
+}
+
+/* Time Column */
+.time-header,
+.time-cell {
+  background-color: #f9fafb;
+  font-weight: 600;
+  color: #2c3e50;
+  font-size: 0.9rem;
+}
+
+/* Empty Cells */
+.empty-cell {
+  background-color: #fafafa;
+  color: #ddd;
+  font-size: 1.2rem;
+}
+
+/* Lunch Cell */
+.lunch-cell {
+  background: linear-gradient(135deg, #fff5e1 0%, #ffe4a3 100%);
+  font-weight: 600;
+  color: #7d5a00;
+  font-size: 1rem;
+}
+
+/* Class Cells */
+.class-cell {
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  transition: all 0.2s ease;
+}
+
+.class-cell:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+}
+
+/* FYS202 - Green */
+.fys202 {
+  background: linear-gradient(135deg, #56d9a0 0%, #00b874 100%);
+  color: white;
+}
+
+/* FYS203 - Purple */
+.fys203 {
+  background: linear-gradient(135deg, #9b8ff5 0%, #6c5ce7 100%);
+  color: white;
+}
+
+/* Class Cell Content */
+.class-name {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.class-lecturer {
+  font-size: 0.85rem;
+  margin-bottom: 3px;
+  opacity: 0.95;
+}
+
+.class-room {
+  font-size: 0.8rem;
+  opacity: 0.9;
+  font-style: italic;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 1200px) {
+  .gold-header h1 {
+    font-size: 1.6rem;
+  }
+
+  .timetable-content h2 {
+    font-size: 1.4rem;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .gold-header {
+    padding: 15px;
+  }
+
+  .gold-header h1 {
+    font-size: 1.4rem;
+  }
+
+  .home-content h2 {
+    font-size: 1.3rem;
+  }
+
+  .welcome-message {
+    font-size: 0.95rem;
+  }
+
+  .view-timetable-btn,
+  .back-btn {
+    padding: 10px 24px;
+    font-size: 0.95rem;
+  }
+
+  .timetable th,
+  .timetable td {
+    padding: 8px 6px;
+    font-size: 0.85rem;
+  }
+
+  .class-name {
+    font-size: 0.9rem;
+  }
+
+  .class-lecturer {
+    font-size: 0.8rem;
+  }
+
+  .class-room {
+    font-size: 0.75rem;
+  }
+
+  .table-wrapper {
+    padding: 10px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .gold-header {
+    padding: 12px;
+  }
+
+  .gold-header h1 {
+    font-size: 1.2rem;
+  }
+
+  .table-wrapper {
+    padding: 8px;
+    border-radius: 8px;
+  }
+
+  .timetable th,
+  .timetable td {
+    padding: 6px 4px;
+    font-size: 0.8rem;
+  }
+}
